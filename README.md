@@ -13,8 +13,8 @@ The text and figures are licensed like the code, under [PolyForm Noncommercial 1
 (source-available, not open source); commercial use needs the author's permission. The data in them keep their own
 terms, credited on the page under "Data and licences" (it contains modified Copernicus Sentinel data, for example).
 
-Required Notice: Copyright 2026 Shivaji Patil (shivaji@shivajipatil.com)
+Required Notice: Copyright 2026 Shivaji Patil (github.com/shivaji-patil)
 
 ## Contact
 
-Shivaji Patil, St. John's, NL · [shivaji@shivajipatil.com](mailto:shivaji@shivajipatil.com)
+Shivaji Patil, St. John's, NL · [github.com/shivaji-patil](https://github.com/shivaji-patil)
